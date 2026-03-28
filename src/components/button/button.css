@@ -1,0 +1,21 @@
+.btn {
+  outline: none;
+  background: var(--secondary);
+  border: 2px solid transparent;
+  color: var(--opposit);
+  border-radius: var(--radius);
+  height: var(--h-1);
+  font-size: var(--font-3);
+  cursor: pointer;
+  max-width: var(--w-1);
+}
+
+.btn:hover {
+  background: var(--primary);
+}
+
+.btn:focus {
+  border: 2px solid var(--primary);
+  background: transparent;
+  color: var(--primary);
+}

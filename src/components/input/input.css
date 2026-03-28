@@ -1,0 +1,28 @@
+.input {
+  color: var(--secondary);
+
+  label {
+    color: var(--secondary);
+    display: block;
+  }
+
+  input {
+    margin-top: var(--step-2);
+    color: var(--secondary);
+    outline: none;
+    border: var(--step-1) solid var(--secondary);
+    border-radius: var(--radius);
+    font-size: var(--font-3);
+    height: var(--h-1);
+    width: var(--w-1);
+    display: block;
+  }
+
+  input:hover {
+    border: var(--step-1) solid var(--primary);
+  }
+
+  input:focus {
+    border: var(--step-1) solid var(--primary);
+  }
+}

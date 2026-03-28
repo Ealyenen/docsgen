@@ -1,0 +1,22 @@
+.app-wrap {
+  border: (--radius);
+  margin: 40px;
+  display: flex;
+  flex-direction: column;
+  gap: var(--step-4);
+
+  .styles-params {
+    display: flex;
+    gap: var(--step-4);
+    flex-wrap: wrap;
+  }
+
+  .btn-wrap {
+    display: flex;
+    gap: var(--step-4);
+
+    button {
+      flex: 1
+    };
+  }
+}

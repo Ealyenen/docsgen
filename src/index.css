@@ -1,0 +1,39 @@
+:root {
+  --primary: #ff8a65;
+  --secondary: #697689;
+  --opposit: #f9fafc;
+
+  --radius: 4px;
+
+  --font-1: 48px;
+  --font-2: 24px;
+  --font-3: 18px;
+  --font-4: 12px;
+
+  --h-1: 32px;
+  --h-2: 200px;
+  --w-1: 200px;
+  --w-2: 600px;
+
+  --transition: 0.3s;
+
+  --step-1: 2px;
+  --step-2: 4px;
+  --step-3: 8px;
+  --step-4: 16px;
+  --step-5: 32px;
+  --step-6: 64px;
+
+  --index-1: 0;
+  --index-1000: 1000;
+}
+
+* {
+  box-sizing: border-box;
+  transition: var(--transition);
+}
+
+body {
+  margin: 0;
+  font-family: "Roboto", sans-serif;
+}

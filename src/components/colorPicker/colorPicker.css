@@ -1,0 +1,38 @@
+.color-picker {
+  color: var(--secondary);
+
+  label {
+    color: var(--secondary);
+    display: block;
+  }
+
+  .value {
+    margin-top: var(--step-2);
+    position: relative;
+    height: var(--h-1);
+    width: var(--w-1);
+    border: 2px solid var(--secondary);
+    cursor: pointer;
+    border-radius: var(--radius);
+    outline: none;
+
+    .popover {
+      position: absolute;
+      top: 36px;
+      display: none;
+      z-index: var(--index-1000);
+    }
+
+    .popover[data-open="true"] {
+      display: block;
+    }
+  }
+
+  .value:hover {
+    border: var(--step-1) solid var(--primary);
+  }
+
+  .value[data-open="true"] {
+    border: 2px solid var(--primary);
+  }
+}
